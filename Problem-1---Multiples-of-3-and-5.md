@@ -50,4 +50,6 @@ For N = 1000, the straightforward solution took less than 0.01 seconds to run on
 
 Fortunately, this problem actually has a closed-form solution and can be done entirely by hand. To illustrate the idea behind this approach, consider the simpler problem of summing all multiples of k below N, where k and N are arbitrary natural numbers:
 
-# Inclusion-exclusion principle
+<p align="center"><img src="https://rawgit.com/crumpmasterjc/projecteuler.wiki/master/svgs/c589030ede2bdd50018bdea49dc28552.svg?invert_in_darkmode" align=middle width=120.08888099999999pt height=49.9887465pt/></p>
+
+### Inclusion-exclusion principle
