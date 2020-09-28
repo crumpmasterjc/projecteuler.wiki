@@ -1,3 +1,1 @@
-Solutions:
-
-#1
+The wiki has moved to [GitLab.](https://gitlab.com/crumpmasterjc/projecteuler/-/wikis/home)
